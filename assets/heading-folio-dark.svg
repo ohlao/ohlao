@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="46" viewBox="0 0 860 46" role="img" aria-label="造物册页 Folio of Works">
+  <line x1="0" y1="23" x2="312" y2="23" stroke="#382F26" stroke-width="0.9" />
+  <line x1="548" y1="23" x2="860" y2="23" stroke="#382F26" stroke-width="0.9" />
+  <!-- Song fishtail diamond ornaments -->
+  <polygon points="322,23 326,19.5 330,23 326,26.5" fill="#E37E6B" opacity="0.85" />
+  <polygon points="530,23 534,19.5 538,23 534,26.5" fill="#E37E6B" opacity="0.85" />
+  <text x="430" y="21" text-anchor="middle" fill="#F2EADC" font-family="'Noto Serif SC', 'Songti SC', 'STSong', 'Source Han Serif SC', 'SimSun', Georgia, serif" font-size="16" letter-spacing="4">〔 造 物 册 页 〕</text>
+  <text x="430" y="37" text-anchor="middle" fill="#7D7164" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" font-style="italic" letter-spacing="2.2">FOLIO OF OPEN-SOURCE WORKS</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="72" viewBox="0 0 860 72" role="img" aria-label="OHLAO 造物记 · 素构纸墨 · 朱砂为印">
+  <line x1="0" y1="36" x2="256" y2="36" stroke="#382F26" stroke-width="0.85" />
+  <line x1="604" y1="36" x2="860" y2="36" stroke="#382F26" stroke-width="0.85" />
+
+  <!-- Centered Song colophon double-line cartouche -->
+  <rect x="268" y="12" width="324" height="48" rx="3" fill="#191512" stroke="#57493B" stroke-width="1" />
+  <rect x="272" y="16" width="316" height="40" rx="2" fill="none" stroke="#3D3329" stroke-width="0.6" />
+  <text x="418" y="34" text-anchor="middle" fill="#F2EADC" font-family="'Noto Serif SC', 'Songti SC', 'STSong', 'Source Han Serif SC', 'SimSun', Georgia, serif" font-size="13.5" letter-spacing="2">素构纸墨 · 朱砂为印</text>
+  <text x="418" y="49.5" text-anchor="middle" fill="#B0A28E" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" font-style="italic" letter-spacing="1.2">OHLAO Craft — Built to Run</text>
+  <!-- Miniature vermilion seal inside colophon -->
+  <g transform="translate(554,25)">
+    <rect x="0.5" y="0.5" width="21" height="21" rx="2" fill="#E37E6B" fill-opacity="0.92" />
+    <rect x="2.2" y="2.2" width="17.6" height="17.6" rx="1" fill="none" stroke="#1B1310" stroke-width="0.65" stroke-opacity="0.8" />
+    <text x="11" y="15" text-anchor="middle" fill="#1B1310" font-family="'Noto Serif SC', 'Songti SC', 'STSong', 'Source Han Serif SC', 'SimSun', Georgia, serif" font-size="11" font-weight="600">印</text>
+  </g>
+</svg>
