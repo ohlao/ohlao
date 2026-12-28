@@ -1,41 +1,50 @@
-<h1 align="center">Margetrp Hub</h1>
 <p align="center">
-  <img src="./assets/profile-avatar.png" alt="Margetrp Hub avatar" width="168" />
-</p>
-<p align="center">
-  Building practical AI workbenches, design systems, and self-hosted infrastructure.
-</p>
-<p align="center">
-  Pure-Go &amp; Web Engineering · Design Systems · Local-First AI Tools · Self-Hosted Gateways
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-obsidian-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/hero-obsidian-light.svg"><img alt="Somnuss — Craft · Systems · Self-Hosted" src="./assets/hero-obsidian-light.svg" width="100%"></picture>
 </p>
 
-## Open-Source Ecosystem
+### Selected Craft
 
-### Creative & Design Foundation
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/margetrp-hub/CraftUI"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-craftui-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-craftui-light.svg"><img alt="CraftUI — Vue 3 & React 18/19 Design System & Native MCP" src="./assets/card-craftui-light.svg" width="100%"></picture></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/margetrp-hub/CraftStudio"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-craftstudio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-craftstudio-light.svg"><img alt="CraftStudio — Self-Hosted AI Image & Video Workstation" src="./assets/card-craftstudio-light.svg" width="100%"></picture></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/margetrp-hub/nisoo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-nisoo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-nisoo-light.svg"><img alt="Nisoo — Local-First Personal AI Workspace & Companion" src="./assets/card-nisoo-light.svg" width="100%"></picture></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/margetrp-hub/tomodesk"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-tomodesk-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-tomodesk-light.svg"><img alt="TomoDesk — Open-Source Control Plane for 12+ AI Coding Tools" src="./assets/card-tomodesk-light.svg" width="100%"></picture></a>
+    </td>
+  </tr>
+</table>
 
-| Project | Description | Stack |
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-obsidian-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/divider-obsidian-light.svg"><img alt="" src="./assets/divider-obsidian-light.svg" width="100%"></picture>
+</p>
+
+### Gateways &amp; Self-Hosted Utilities
+
+| Repository | Focus | Stack |
 | :--- | :--- | :--- |
-| [**CraftUI**](https://github.com/margetrp-hub/CraftUI) | Cross-project Vue 3 &amp; React 18/19 design system (`@ai-design-system/*`), W3C DTCG tokens, visual languages, optical motion primitives, and zero-dependency native MCP server. ([Live Workshop](https://margetrp-hub.github.io/CraftUI/)) | Vue 3 · React 19 · CSS · MCP |
-| [**CraftStudio**](https://github.com/margetrp-hub/CraftStudio) | Self-hosted AI image &amp; video creation workstation with infinite canvas branching, native xAI Grok / OpenAI / Gemini adapters, pure-Go server, and zero-Electron Windows desktop app. | Go · React · SQLite · Docker |
+| [**ohlao-sub2api**](https://github.com/margetrp-hub/ohlao-sub2api) | Enhanced AI API distribution gateway with four CraftUI structural themes, multi-tenant subsites, 3-party tickets, enterprise team pools, and embedded CraftStudio &amp; OH! Haolema. | `Go` · `Vue 3` · `PostgreSQL` |
+| [**ohlao-ops**](https://github.com/margetrp-hub/ohlao-ops) | Open-source operations, real-margin accounting, and read-only security monitoring console for Sub2API &amp; NewAPI gateways. ([Demo](https://margetrp-hub.github.io/ohlao-ops/)) | `Go` · `React` · `Docker` |
+| [**gpt-account-manager**](https://github.com/margetrp-hub/gpt-account-manager) | Self-hosted personal GPT account &amp; verification-mailbox workbench with Cloudflare mail pools, 401 refresh checks, and 12-format session conversion. ([Live Demo](https://demo.cmgptm.online)) | `Python` · `Docker` · `Workers` |
+| [**oh-haolema**](https://github.com/margetrp-hub/oh-haolema) | Pluggable pixel cyber-cafe &amp; mini-game companion for Sub2API / NewAPI sites. | `TypeScript` · `Vite` · `Docker` |
 
-### AI Workspaces & Developer Companions
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-obsidian-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/divider-obsidian-light.svg"><img alt="" src="./assets/divider-obsidian-light.svg" width="100%"></picture>
+</p>
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| [**Nisoo**](https://github.com/margetrp-hub/nisoo) | Local-first personal AI workspace &amp; desktop companion with unified memory, native runtime, and cross-platform packaging. | Go · Wails · React · Capacitor |
-| [**TomoDesk**](https://github.com/margetrp-hub/tomodesk) | Open-source desktop companion &amp; control plane for 12+ AI coding tools — memory graph, MCP &amp; secret guard, quota cockpit, modular themes, and 60fps desktop pet. ([Homepage](https://tomo.nisoogo.cv)) | Go · React · WebView2 |
-
-### AI API Gateway & Operations
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| [**OHLao Sub2API**](https://github.com/margetrp-hub/ohlao-sub2api) | Enhanced AI API distribution gateway with four CraftUI structural themes, multi-tenant subsites, 3-party support tickets, enterprise team pools, and embedded CraftStudio &amp; OH! Haolema. | Go · Vue 3 · PostgreSQL |
-| [**OHLao Ops**](https://github.com/margetrp-hub/ohlao-ops) | Open-source operations, real-margin accounting, and read-only security monitoring console for Sub2API &amp; NewAPI gateways. ([Demo](https://margetrp-hub.github.io/ohlao-ops/)) | Go · React · Docker |
-| [**GPT Account Manager**](https://github.com/margetrp-hub/gpt-account-manager) | Self-hosted personal GPT account &amp; verification-mailbox workbench with Cloudflare mail pools, 401 refresh checks, and 12-format session conversion. ([Live Demo](https://demo.cmgptm.online)) | Python · Docker · Workers |
-| [**OH! 薅乐马 (`oh-haolema`)**](https://github.com/margetrp-hub/oh-haolema) | Pixel cyber-cafe &amp; mini-game companion pluggable into Sub2API / NewAPI sites. | TypeScript · Vite · Docker |
-
-## Engineering Principles
-
-- **Deployable over demo**: Every public project ships with real Docker images, single-binary builds, or verified quickstart paths.
-- **Strict public/private boundaries**: Production credentials, internal operations, and private data never enter public repositories.
-- **Unified release hygiene**: Single source of truth for versions, automated CI release gates, and clean reproducible builds.
+<p align="center">
+  <sub>
+    <strong>Built to run, not just to demo</strong> &nbsp;·&nbsp;
+    <a href="https://margetrp-hub.github.io/CraftUI/">CraftUI Workshop</a> &nbsp;·&nbsp;
+    <a href="https://tomo.nisoogo.cv">TomoDesk</a> &nbsp;·&nbsp;
+    <a href="https://demo.cmgptm.online">GPT Account Manager Demo</a>
+  </sub>
+</p>
