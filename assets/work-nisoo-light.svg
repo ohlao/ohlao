@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="90" viewBox="0 0 860 90" role="img" aria-label="Nisoo">
+  <text x="16" y="28" fill="#9A742F" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic">vi.</text>
+  <text x="60" y="28" fill="#1C1E23" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" font-weight="600">Nisoo</text>
+  <text x="822" y="27" text-anchor="end" fill="#3B3F4A" font-family="Georgia, 'Times New Roman', serif" font-size="14">1</text>
+  <path d="M 835 16.5 L 836.6 20 L 840.4 20.5 L 837.6 23.1 L 838.3 26.8 L 835 25 L 831.7 26.8 L 832.4 23.1 L 829.6 20.5 L 833.4 20 Z" fill="none" stroke="#A47E35" stroke-width="1.1" stroke-linejoin="round" />
+  <text x="60" y="51" fill="#3B3F4A" font-family="'Noto Serif SC', 'Songti SC', 'STSong', 'Source Han Serif SC', 'SimSun', Georgia, serif" font-size="13.5">本地优先个人 AI 工作区与跨端桌面伴侣：统一记忆、原生 Go 内核、Windows MSI 与 Android 交付。</text>
+  <text x="60" y="71" fill="#727885" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" font-style="italic">Local-first personal AI workspace &amp; desktop companion with unified memory and native Go runtime.</text>
+  <text x="842" y="51" text-anchor="end" fill="#9AA0AC" font-family="'Noto Serif SC', 'Songti SC', 'STSong', 'Source Han Serif SC', 'SimSun', Georgia, serif" font-size="11.5">作者</text>
+  <text x="842" y="70" text-anchor="end" fill="#9AA0AC" font-family="Georgia, 'Times New Roman', serif" font-size="11" font-style="italic">author</text>
+  <line x1="60" y1="87.5" x2="844" y2="87.5" stroke="#E4E1D8" stroke-width="0.75" stroke-dasharray="2 3" opacity="0.8" />
+</svg>

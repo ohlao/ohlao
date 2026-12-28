@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="52" viewBox="0 0 860 52" role="img" aria-label="一些作品 some of my work">
+  <text x="16" y="36" fill="#1C1E23" font-family="'Noto Serif SC', 'Songti SC', 'STSong', 'Source Han Serif SC', 'SimSun', Georgia, serif" font-size="18" letter-spacing="1.5">一些作品</text>
+  <text x="104" y="36" fill="#727885" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-style="italic">some of my work</text>
+  <path d="M 216.0 32.0 Q 226.0 34.2 236.0 32.0 Q 246.0 29.8 256.0 32.0 Q 266.0 34.2 276.0 32.0 Q 286.0 29.8 296.0 32.0 Q 306.0 34.2 316.0 32.0 Q 326.0 29.8 336.0 32.0 Q 346.0 34.2 356.0 32.0 Q 366.0 29.8 376.0 32.0 Q 386.0 34.2 396.0 32.0 Q 406.0 29.8 416.0 32.0 Q 426.0 34.2 436.0 32.0 Q 446.0 29.8 456.0 32.0 Q 466.0 34.2 476.0 32.0 Q 486.0 29.8 496.0 32.0 Q 506.0 34.2 516.0 32.0 Q 526.0 29.8 536.0 32.0 Q 546.0 34.2 556.0 32.0 Q 566.0 29.8 576.0 32.0 Q 586.0 34.2 596.0 32.0 Q 606.0 29.8 616.0 32.0 Q 626.0 34.2 636.0 32.0 Q 646.0 29.8 656.0 32.0 Q 666.0 34.2 676.0 32.0 Q 686.0 29.8 696.0 32.0 Q 706.0 34.2 716.0 32.0 Q 726.0 29.8 736.0 32.0 Q 746.0 34.2 756.0 32.0" fill="none" stroke="#C9B07A" stroke-width="1.15" opacity="0.85" />
+  <!-- Minimal botanical ginkgo/gold blossom ornament -->
+  <g transform="translate(768,8)">
+    <path d="M 32 30 C 18 28 10 18 16 10 C 24 12 30 20 32 30 Z" fill="#D9B97A" opacity="0.72" />
+    <path d="M 32 30 C 26 16 32 4 42 8 C 44 18 38 25 32 30 Z" fill="#B88C4A" opacity="0.62" />
+    <path d="M 32 30 C 42 20 56 16 58 24 C 50 30 40 31 32 30 Z" fill="#D9B97A" opacity="0.68" />
+    <path d="M 2 30 Q 32 33 66 29" fill="none" stroke="#7A826E" stroke-width="1.2" opacity="0.7" />
+  </g>
+</svg>

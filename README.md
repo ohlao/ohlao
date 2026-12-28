@@ -1,50 +1,19 @@
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-obsidian-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/hero-obsidian-light.svg"><img alt="OHLAO — Craft · Systems · Self-Hosted" src="./assets/hero-obsidian-light.svg" width="100%"></picture>
+<p>
+  <a href="https://margetrp-hub.github.io/CraftUI/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-editorial-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/hero-editorial-light.svg"><img alt="OHLAO — 把散落的 AI 工作流，打磨成安静趁手的工具" src="./assets/hero-editorial-light.svg" width="100%"></picture></a>
 </p>
 
-### Selected Craft
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/margetrp-hub/CraftUI"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-craftui-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-craftui-light.svg"><img alt="CraftUI — Vue 3 & React 18/19 Design System & Native MCP" src="./assets/card-craftui-light.svg" width="100%"></picture></a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/margetrp-hub/CraftStudio"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-craftstudio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-craftstudio-light.svg"><img alt="CraftStudio — Self-Hosted AI Image & Video Workstation" src="./assets/card-craftstudio-light.svg" width="100%"></picture></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/margetrp-hub/nisoo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-nisoo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-nisoo-light.svg"><img alt="Nisoo — Local-First Personal AI Workspace & Companion" src="./assets/card-nisoo-light.svg" width="100%"></picture></a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/margetrp-hub/tomodesk"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-tomodesk-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-tomodesk-light.svg"><img alt="TomoDesk — Open-Source Control Plane for 12+ AI Coding Tools" src="./assets/card-tomodesk-light.svg" width="100%"></picture></a>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-obsidian-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/divider-obsidian-light.svg"><img alt="" src="./assets/divider-obsidian-light.svg" width="100%"></picture>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/label-works-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/label-works-light.svg"><img alt="一些作品 · some of my work" src="./assets/label-works-light.svg" width="100%"></picture>
+  <a href="https://github.com/margetrp-hub/CraftUI"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-craftui-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/work-craftui-light.svg"><img alt="CraftUI: Cross-project Vue 3 &amp; React 18/19 design system, W3C tokens &amp; zero-dependency native MCP." src="./assets/work-craftui-light.svg" width="100%"></picture></a>
+  <a href="https://github.com/margetrp-hub/CraftStudio"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-craftstudio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/work-craftstudio-light.svg"><img alt="CraftStudio: Self-hosted AI image &amp; video infinite canvas studio — pure-Go server &amp; zero-Electron desktop." src="./assets/work-craftstudio-light.svg" width="100%"></picture></a>
+  <a href="https://github.com/margetrp-hub/gpt-account-manager"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-gpt-account-manager-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/work-gpt-account-manager-light.svg"><img alt="gpt-account-manager: Self-hosted GPT account &amp; mailbox workbench with Cloudflare mail pools and 12-format converter." src="./assets/work-gpt-account-manager-light.svg" width="100%"></picture></a>
+  <a href="https://github.com/margetrp-hub/ohlao-sub2api"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-ohlao-sub2api-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/work-ohlao-sub2api-light.svg"><img alt="ohlao-sub2api: Enhanced AI API gateway with four CraftUI themes, multi-tenant subsites, and enterprise pools." src="./assets/work-ohlao-sub2api-light.svg" width="100%"></picture></a>
+  <a href="https://github.com/margetrp-hub/ohlao-ops"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-ohlao-ops-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/work-ohlao-ops-light.svg"><img alt="ohlao-ops: Open-source operations, real-margin accounting, and security radar for Sub2API &amp; NewAPI." src="./assets/work-ohlao-ops-light.svg" width="100%"></picture></a>
+  <a href="https://github.com/margetrp-hub/nisoo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-nisoo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/work-nisoo-light.svg"><img alt="Nisoo: Local-first personal AI workspace &amp; desktop companion with unified memory and native Go runtime." src="./assets/work-nisoo-light.svg" width="100%"></picture></a>
+  <a href="https://github.com/margetrp-hub/tomodesk"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-tomodesk-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/work-tomodesk-light.svg"><img alt="TomoDesk: Open-source desktop control plane for 12+ AI coding tools with memory graph and 60fps pet." src="./assets/work-tomodesk-light.svg" width="100%"></picture></a>
+  <a href="https://github.com/margetrp-hub/oh-haolema"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-oh-haolema-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/work-oh-haolema-light.svg"><img alt="oh-haolema: Pluggable pixel cyber-cafe &amp; mini-game companion for Sub2API / NewAPI sites." src="./assets/work-oh-haolema-light.svg" width="100%"></picture></a>
 </p>
 
-### Gateways &amp; Self-Hosted Utilities
-
-| Repository | Focus | Stack |
-| :--- | :--- | :--- |
-| [**ohlao-sub2api**](https://github.com/margetrp-hub/ohlao-sub2api) | Enhanced AI API distribution gateway with four CraftUI structural themes, multi-tenant subsites, 3-party tickets, enterprise team pools, and embedded CraftStudio &amp; OH! Haolema. | `Go` · `Vue 3` · `PostgreSQL` |
-| [**ohlao-ops**](https://github.com/margetrp-hub/ohlao-ops) | Open-source operations, real-margin accounting, and read-only security monitoring console for Sub2API &amp; NewAPI gateways. ([Demo](https://margetrp-hub.github.io/ohlao-ops/)) | `Go` · `React` · `Docker` |
-| [**gpt-account-manager**](https://github.com/margetrp-hub/gpt-account-manager) | Self-hosted personal GPT account &amp; verification-mailbox workbench with Cloudflare mail pools, 401 refresh checks, and 12-format session conversion. ([Live Demo](https://demo.cmgptm.online)) | `Python` · `Docker` · `Workers` |
-| [**oh-haolema**](https://github.com/margetrp-hub/oh-haolema) | Pluggable pixel cyber-cafe &amp; mini-game companion for Sub2API / NewAPI sites. | `TypeScript` · `Vite` · `Docker` |
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-obsidian-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/divider-obsidian-light.svg"><img alt="" src="./assets/divider-obsidian-light.svg" width="100%"></picture>
-</p>
-
-<p align="center">
-  <sub>
-    <strong>Built to run, not just to demo</strong> &nbsp;·&nbsp;
-    <a href="https://margetrp-hub.github.io/CraftUI/">CraftUI Workshop</a> &nbsp;·&nbsp;
-    <a href="https://tomo.nisoogo.cv">TomoDesk</a> &nbsp;·&nbsp;
-    <a href="https://demo.cmgptm.online">GPT Account Manager Demo</a>
-  </sub>
+<p>
+  <a href="https://margetrp-hub.github.io/CraftUI/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-editorial-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/footer-editorial-light.svg"><img alt="器以载道，静以致远。 — OHLAO" src="./assets/footer-editorial-light.svg" width="100%"></picture></a>
 </p>
