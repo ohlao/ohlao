@@ -1,9 +1,9 @@
 <p>
-  <a href="https://margetrp-hub.github.io/CraftUI/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-editorial-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/hero-editorial-light.svg"><img alt="OHLAO — 把散落的 AI 工作流，打磨成安静趁手的工具" src="./assets/hero-editorial-light.svg" width="100%"></picture></a>
+  <a href="https://margetrp-hub.github.io/CraftUI/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-editorial-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/hero-editorial-light.svg"><img alt="OHLAO — 素构 · 宋韵纸墨" src="./assets/hero-editorial-light.svg" width="100%"></picture></a>
 </p>
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/label-works-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/label-works-light.svg"><img alt="一些作品 · some of my work" src="./assets/label-works-light.svg" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/label-works-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/label-works-light.svg"><img alt="造物志 · Craft & Systems" src="./assets/label-works-light.svg" width="100%"></picture>
   <a href="https://github.com/margetrp-hub/CraftUI"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-craftui-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/work-craftui-light.svg"><img alt="CraftUI: Cross-project Vue 3 &amp; React 18/19 design system, W3C tokens &amp; zero-dependency native MCP." src="./assets/work-craftui-light.svg" width="100%"></picture></a>
   <a href="https://github.com/margetrp-hub/CraftStudio"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-craftstudio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/work-craftstudio-light.svg"><img alt="CraftStudio: Self-hosted AI image &amp; video infinite canvas studio — pure-Go server &amp; zero-Electron desktop." src="./assets/work-craftstudio-light.svg" width="100%"></picture></a>
   <a href="https://github.com/margetrp-hub/gpt-account-manager"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-gpt-account-manager-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/work-gpt-account-manager-light.svg"><img alt="gpt-account-manager: Self-hosted GPT account &amp; mailbox workbench with Cloudflare mail pools and 12-format converter." src="./assets/work-gpt-account-manager-light.svg" width="100%"></picture></a>
@@ -15,5 +15,5 @@
 </p>
 
 <p>
-  <a href="https://margetrp-hub.github.io/CraftUI/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-editorial-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/footer-editorial-light.svg"><img alt="器以载道，静以致远。 — OHLAO" src="./assets/footer-editorial-light.svg" width="100%"></picture></a>
+  <a href="https://margetrp-hub.github.io/CraftUI/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-editorial-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/footer-editorial-light.svg"><img alt="素构纸墨 · 朱砂为印 — OHLAO" src="./assets/footer-editorial-light.svg" width="100%"></picture></a>
 </p>

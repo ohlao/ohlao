@@ -1,11 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="90" viewBox="0 0 860 90" role="img" aria-label="gpt-account-manager">
-  <text x="16" y="28" fill="#DEC082" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic">iii.</text>
-  <text x="60" y="28" fill="#EDEAE2" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" font-weight="600">gpt-account-manager</text>
-  <text x="822" y="27" text-anchor="end" fill="#C8C5BC" font-family="Georgia, 'Times New Roman', serif" font-size="14">134</text>
-  <path d="M 835 16.5 L 836.6 20 L 840.4 20.5 L 837.6 23.1 L 838.3 26.8 L 835 25 L 831.7 26.8 L 832.4 23.1 L 829.6 20.5 L 833.4 20 Z" fill="none" stroke="#DEC082" stroke-width="1.1" stroke-linejoin="round" />
-  <text x="60" y="51" fill="#C8C5BC" font-family="'Noto Serif SC', 'Songti SC', 'STSong', 'Source Han Serif SC', 'SimSun', Georgia, serif" font-size="13.5">个人自托管 GPT 账号与取码邮箱工作台：Cloudflare 邮箱池、401 刷新测活与 12 格式 Session 互转。</text>
-  <text x="60" y="71" fill="#8F949F" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" font-style="italic">Self-hosted GPT account &amp; mailbox workbench with Cloudflare mail pools and 12-format converter.</text>
-  <text x="842" y="51" text-anchor="end" fill="#6B707B" font-family="'Noto Serif SC', 'Songti SC', 'STSong', 'Source Han Serif SC', 'SimSun', Georgia, serif" font-size="11.5">作者</text>
-  <text x="842" y="70" text-anchor="end" fill="#6B707B" font-family="Georgia, 'Times New Roman', serif" font-size="11" font-style="italic">author</text>
-  <line x1="60" y1="87.5" x2="844" y2="87.5" stroke="#2D3139" stroke-width="0.75" stroke-dasharray="2 3" opacity="0.8" />
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="91" viewBox="0 0 860 91" role="img" aria-label="gpt-account-manager">
+  <text x="16" y="28" fill="#E37E6B" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-style="italic">03</text>
+  <text x="56" y="28" fill="#F2EADC" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" font-weight="600">gpt-account-manager</text>
+  <text x="822" y="28" text-anchor="end" fill="#D6CBB8" font-family="Georgia, 'Times New Roman', serif" font-size="14">134</text>
+  <path d="M 835 17.5 L 836.6 21 L 840.4 21.5 L 837.6 24.1 L 838.3 27.8 L 835 26 L 831.7 27.8 L 832.4 24.1 L 829.6 21.5 L 833.4 21 Z" fill="none" stroke="#E37E6B" stroke-width="1.15" stroke-linejoin="round" />
+  <text x="56" y="52" fill="#D6CBB8" font-family="'Noto Serif SC', 'Songti SC', 'STSong', 'Source Han Serif SC', 'SimSun', Georgia, serif" font-size="13.5">个人自托管 GPT 账号与取码邮箱工作台：Cloudflare 邮箱池、401 刷新测活与 12 格式 Session 互转。</text>
+  <text x="56" y="72" fill="#B5A794" font-family="Georgia, 'Times New Roman', serif" font-size="12.2" font-style="italic">Self-hosted GPT account &amp; mailbox workbench with Cloudflare mail pools and 12-format converter.</text>
+  <!-- Song-paper category seal pill on bottom-right -->
+  <rect x="774" y="45.5" width="68" height="21" rx="4" fill="#241E19" stroke="#473B31" stroke-width="0.8" />
+  <text x="808" y="59.5" text-anchor="middle" fill="#B5A794" font-family="'Noto Serif SC', 'Songti SC', 'STSong', 'Source Han Serif SC', 'SimSun', Georgia, serif" font-size="11">账号工作台</text>
+  <line x1="56" y1="88.5" x2="844" y2="88.5" stroke="#3D332B" stroke-width="0.75" stroke-dasharray="2 3.5" opacity="0.85" />
 </svg>

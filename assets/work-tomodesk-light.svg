@@ -1,10 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="90" viewBox="0 0 860 90" role="img" aria-label="TomoDesk">
-  <text x="16" y="28" fill="#9A742F" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic">vii.</text>
-  <text x="60" y="28" fill="#1C1E23" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" font-weight="600">TomoDesk</text>
-  <text x="842" y="27" text-anchor="end" fill="#727885" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" font-style="italic">Go · React</text>
-  <text x="60" y="51" fill="#3B3F4A" font-family="'Noto Serif SC', 'Songti SC', 'STSong', 'Source Han Serif SC', 'SimSun', Georgia, serif" font-size="13.5">面向 12+ AI 编程工具的开源桌面控制面：记忆图谱、MCP 与密钥守卫、配额仪表盘与 60fps 桌宠。</text>
-  <text x="60" y="71" fill="#727885" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" font-style="italic">Open-source desktop control plane for 12+ AI coding tools with memory graph and 60fps pet.</text>
-  <text x="842" y="51" text-anchor="end" fill="#9AA0AC" font-family="'Noto Serif SC', 'Songti SC', 'STSong', 'Source Han Serif SC', 'SimSun', Georgia, serif" font-size="11.5">作者</text>
-  <text x="842" y="70" text-anchor="end" fill="#9AA0AC" font-family="Georgia, 'Times New Roman', serif" font-size="11" font-style="italic">author</text>
-  <line x1="60" y1="87.5" x2="844" y2="87.5" stroke="#E4E1D8" stroke-width="0.75" stroke-dasharray="2 3" opacity="0.8" />
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="91" viewBox="0 0 860 91" role="img" aria-label="TomoDesk">
+  <text x="16" y="28" fill="#B83828" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-style="italic">07</text>
+  <text x="56" y="28" fill="#271F1A" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" font-weight="600">TomoDesk</text>
+  <text x="842" y="28" text-anchor="end" fill="#6B5E52" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" font-style="italic">Go · React</text>
+  <text x="56" y="52" fill="#433830" font-family="'Noto Serif SC', 'Songti SC', 'STSong', 'Source Han Serif SC', 'SimSun', Georgia, serif" font-size="13.5">面向 12+ AI 编程工具的开源桌面控制面：记忆图谱、MCP 与密钥守卫、配额仪表盘与 60fps 桌宠。</text>
+  <text x="56" y="72" fill="#6B5E52" font-family="Georgia, 'Times New Roman', serif" font-size="12.2" font-style="italic">Open-source desktop control plane for 12+ AI coding tools with memory graph and 60fps pet.</text>
+  <!-- Song-paper category seal pill on bottom-right -->
+  <rect x="774" y="45.5" width="68" height="21" rx="4" fill="#F4EFE4" stroke="#DDD3C2" stroke-width="0.8" />
+  <text x="808" y="59.5" text-anchor="middle" fill="#6B5E52" font-family="'Noto Serif SC', 'Songti SC', 'STSong', 'Source Han Serif SC', 'SimSun', Georgia, serif" font-size="11">桌面中控</text>
+  <line x1="56" y1="88.5" x2="844" y2="88.5" stroke="#DDD3C2" stroke-width="0.75" stroke-dasharray="2 3.5" opacity="0.85" />
 </svg>

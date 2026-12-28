@@ -1,10 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="90" viewBox="0 0 860 90" role="img" aria-label="oh-haolema">
-  <text x="16" y="28" fill="#DEC082" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic">viii.</text>
-  <text x="60" y="28" fill="#EDEAE2" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" font-weight="600">oh-haolema</text>
-  <text x="842" y="27" text-anchor="end" fill="#8F949F" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" font-style="italic">TS · Vite</text>
-  <text x="60" y="51" fill="#C8C5BC" font-family="'Noto Serif SC', 'Songti SC', 'STSong', 'Source Han Serif SC', 'SimSun', Georgia, serif" font-size="13.5">可插拔接入 Sub2API / NewAPI 站点的像素网吧与小游戏娱乐站（OH! 薅乐马）。</text>
-  <text x="60" y="71" fill="#8F949F" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" font-style="italic">Pluggable pixel cyber-cafe &amp; mini-game companion for Sub2API / NewAPI sites.</text>
-  <text x="842" y="51" text-anchor="end" fill="#6B707B" font-family="'Noto Serif SC', 'Songti SC', 'STSong', 'Source Han Serif SC', 'SimSun', Georgia, serif" font-size="11.5">作者</text>
-  <text x="842" y="70" text-anchor="end" fill="#6B707B" font-family="Georgia, 'Times New Roman', serif" font-size="11" font-style="italic">author</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="91" viewBox="0 0 860 91" role="img" aria-label="oh-haolema">
+  <text x="16" y="28" fill="#E37E6B" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-style="italic">08</text>
+  <text x="56" y="28" fill="#F2EADC" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" font-weight="600">oh-haolema</text>
+  <text x="842" y="28" text-anchor="end" fill="#B5A794" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" font-style="italic">TS · Vite</text>
+  <text x="56" y="52" fill="#D6CBB8" font-family="'Noto Serif SC', 'Songti SC', 'STSong', 'Source Han Serif SC', 'SimSun', Georgia, serif" font-size="13.5">可插拔接入 Sub2API / NewAPI 站点的像素网吧与小游戏娱乐站（OH! 薅乐马）。</text>
+  <text x="56" y="72" fill="#B5A794" font-family="Georgia, 'Times New Roman', serif" font-size="12.2" font-style="italic">Pluggable pixel cyber-cafe &amp; mini-game companion for Sub2API / NewAPI sites.</text>
+  <!-- Song-paper category seal pill on bottom-right -->
+  <rect x="774" y="45.5" width="68" height="21" rx="4" fill="#241E19" stroke="#473B31" stroke-width="0.8" />
+  <text x="808" y="59.5" text-anchor="middle" fill="#B5A794" font-family="'Noto Serif SC', 'Songti SC', 'STSong', 'Source Han Serif SC', 'SimSun', Georgia, serif" font-size="11">像素娱乐</text>
 
 </svg>
