@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-obsidian-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/hero-obsidian-light.svg"><img alt="Somnuss — Craft · Systems · Self-Hosted" src="./assets/hero-obsidian-light.svg" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-obsidian-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/hero-obsidian-light.svg"><img alt="OHLAO — Craft · Systems · Self-Hosted" src="./assets/hero-obsidian-light.svg" width="100%"></picture>
 </p>
 
 ### Selected Craft
